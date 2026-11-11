@@ -1,113 +1,82 @@
-# Campus Lost & Found — Final Project
+# Campus Lost & Found
 
-Members:Anouj Pandey-Topendra Gharti Magar-Kabiraj Chaudhary-Anish Kafle
-**Course:** Web Programming
-**University:** Dong-Eui University
+A multi-page front-end website designed to help students at Dong-Eui University browse lost and found items, report belongings, and contact the campus Lost & Found office.
 
----
+## Project Information
 
-## Project Overview
+- **Course:** Web Programming
+- **University:** Dong-Eui University
+- **Project Type:** HTML and CSS website
 
-A multi-page website for reporting, browsing, and recovering lost and found items on campus. Students can report lost belongings, submit items they have found, view current listings, and contact the Lost & Found office.
+## Team Members
 
----
+- Anouj Pandey
+- Topendra Gharti Magar
+- Kabiraj Chaudhary
+- Anish Kafle
 
 ## Pages
 
-| File | Purpose |
+| File | Description |
 |---|---|
-| `index.html` | Home page with video hero and about section |
-| `listings.html` | Browse all lost and found item cards and table |
-| `report-lost.html` | Form to report a lost item |
-| `report-found.html` | Form to submit a found item |
-| `contact.html` | Contact form and office information |
+| `index.html` | Home page with a video hero section and project introduction |
+| `listings.html` | Displays sample lost and found item listings |
+| `report-lost.html` | Form layout for reporting a lost item |
+| `report-found.html` | Form layout for reporting a found item |
+| `contact.html` | Contact form and campus office information |
 
----
+## Project Structure
 
-## File Structure
-
+```text
+campus-lost-found/
+├── index.html
+├── listings.html
+├── report-lost.html
+├── report-found.html
+├── contact.html
+├── README.md
+├── .gitignore
+├── CSS/
+│   ├── style.css
+│   ├── layout.css
+│   └── forms.css
+└── media/
+    ├── campus.mp4
+    ├── backpack.jpeg
+    ├── earbuds.jpeg
+    ├── id.jpeg
+    ├── keys.jpeg
+    ├── phone.jpeg
+    └── wallet.jpeg
 ```
-final-project/
-│
-├── index.html          ← Home page
-├── listings.html       ← Item listings page
-├── report-lost.html    ← Report lost item form
-├── report-found.html   ← Report found item form
-├── contact.html        ← Contact page
-│
-├── style.css           ← Main styles — used by ALL pages
-├── layout.css          ← Page width and column layouts — used by ALL pages
-├── forms.css           ← Form-specific styles — used by form pages only
-│
-├── media/              ← Images and video files
-│   ├── campus.mp4
-│   ├── backpack.jpeg
-│   ├── earbuds.jpeg
-│   ├── id.jpeg
-│   ├── keys.jpeg
-│   ├── phone.jpeg
-│   └── wallet.jpeg
-│
-└── README.md           ← This file
-
----
-
-## CSS Files Explained
-
-### style.css
-The main stylesheet loaded by every page. Contains:
-- CSS variables (colours, fonts, spacing)
-- Base reset and typography
-- Header and navigation
-- Cards, buttons, table, gallery
-- Home page hero (video background) and about section
-- Footer
-- Responsive breakpoints for tablet and mobile
-
-### layout.css
-Controls page width and structural layouts:
-- Centres content and limits max width
-- Header flex layout (logo + nav)
-- Hero two-column grid (text + image)
-- Contact page flex layout (form + sidebar)
-- Responsive overrides
-
-### forms.css
-Loaded only by `report-lost.html`, `report-found.html`, and `contact.html`:
-- Form section cards and fieldsets
-- All input, textarea, and select styling
-- Radio buttons and checkboxes
-- Submit and clear buttons
-- Office info sidebar and hours table
-- Map embed and tips card
-
----
 
 ## Technologies Used
 
-- HTML5 (semantic elements: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<figure>`, `<fieldset>`)
-- CSS3 (Grid, Flexbox, custom properties, media queries, transitions)
-- No JavaScript or external libraries used
+- HTML5 for page structure and semantic elements
+- CSS3 for styling, layouts, responsive design, and transitions
+- CSS Grid and Flexbox for page layouts
+- Local image and video assets
+- Google Maps embed on the contact page
 
----
+## Main Features
 
-## Responsive Design
+- Multi-page navigation
+- Sample lost and found item listings
+- Lost and found report form interfaces
+- Contact information and contact form interface
+- Campus video section
+- Responsive layouts for desktop, tablet, and mobile screens
+- Accessibility features such as image alt text and keyboard skip links
 
-| Screen size | Layout |
-|---|---|
-| Desktop (above 860px) | Full multi-column layouts |
-| Tablet (max 860px) | Two-column grids, stacked header |
-| Mobile (max 560px) | Single column, full-width buttons |
-| Form pages (max 768px) | Stacked form and sidebar |
+## Important Note
 
----
+This project is a front-end website prototype built with HTML and CSS.
 
-## Accessibility Features
+The report and contact forms currently do not connect to a backend or database. Submitted information is not stored or processed.
 
-- Skip link on every page for keyboard navigation
-- `aria-label` on navigation and interactive elements
-- `aria-hidden="true"` on decorative SVG icons
-- `alt` text on all images
-- `title` attribute on the embedded map iframe
-- `scope` attributes on all table headers
-- Required fields marked with both `required` attribute and visual asterisk
+## Running the Project
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
+4. Navigate through the website using the navigation menu.
